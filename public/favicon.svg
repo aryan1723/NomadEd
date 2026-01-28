@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Background - Soft Sage Green -->
+  <rect width="100" height="100" fill="#8B9D83" rx="15"/>
+  
+  <!-- Graduation Cap -->
+  <g transform="translate(50, 50)">
+    <!-- Cap top -->
+    <polygon points="0,-25 -30,-15 -30,-10 30,-10 30,-15" fill="#2C3E50"/>
+    
+    <!-- Cap base -->
+    <rect x="-25" y="-10" width="50" height="8" fill="#34495E" rx="2"/>
+    
+    <!-- Tassel - Soft Coral -->
+    <line x1="25" y1="-20" x2="30" y2="-5" stroke="#E8A598" stroke-width="2"/>
+    <circle cx="30" cy="-5" r="3" fill="#E8A598"/>
+    
+    <!-- Book - Warm Sand -->
+    <rect x="-20" y="5" width="40" height="25" fill="#E8DCC4" rx="2"/>
+    <rect x="-18" y="7" width="36" height="21" fill="#FAF8F3"/>
+    <line x1="-18" y1="12" x2="18" y2="12" stroke="#B8B5AD" stroke-width="1"/>
+    <line x1="-18" y1="17" x2="18" y2="17" stroke="#B8B5AD" stroke-width="1"/>
+    <line x1="-18" y1="22" x2="18" y2="22" stroke="#B8B5AD" stroke-width="1"/>
+  </g>
+</svg>

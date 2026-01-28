@@ -1,0 +1,115 @@
+/* stylelint-disable */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here.
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    /* Soft Sage Green primary (#8B9D83 = HSL 100 12% 57%) */
+    --primary: 100 12% 57%;
+    --primary-foreground: 0 0% 100%;
+    /* Warm Sand secondary (#E8DCC4 = HSL 40 45% 84%) */
+    --secondary: 40 45% 84%;
+    --secondary-foreground: 210 29% 24%;
+    /* Soft Coral accent (#E8A598 = HSL 12 62% 75%) */
+    --accent: 12 62% 75%;
+    --accent-foreground: 210 29% 24%;
+    /* Cream background (#FAF8F3 = HSL 40 43% 97%) */
+    --background: 40 43% 97%;
+    --foreground: 210 29% 24%;
+    /* Card with slight warmth */
+    --card: 40 50% 99%;
+    --card-foreground: 210 29% 24%;
+    --popover: 40 50% 99%;
+    --popover-foreground: 210 29% 24%;
+    /* Soft Gray muted (#B8B5AD = HSL 40 8% 70%) */
+    --muted: 40 15% 93%;
+    --muted-foreground: 40 5% 45%;
+    --destructive: 0 70% 60%;
+    --destructive-foreground: 0 0% 100%;
+    /* Subtle borders */
+    --border: 40 20% 88%;
+    --input: 40 20% 88%;
+    --ring: 100 12% 57%;
+    /* Chart colors with natural palette */
+    --chart-1: 100 12% 57%;
+    --chart-2: 12 62% 75%;
+    --chart-3: 40 45% 70%;
+    --chart-4: 100 20% 45%;
+    --chart-5: 12 50% 60%;
+    /* Sidebar with sage green */
+    --sidebar-background: 100 15% 95%;
+    --sidebar-foreground: 210 29% 24%;
+    --sidebar-primary: 100 12% 57%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 40 45% 88%;
+    --sidebar-accent-foreground: 210 29% 24%;
+    --sidebar-border: 40 20% 85%;
+    --sidebar-ring: 100 12% 57%;
+  }
+
+  .dark {
+    /* Deep warm gray backgrounds */
+    --background: 30 8% 15%;
+    --foreground: 40 20% 92%;
+    --card: 30 8% 18%;
+    --card-foreground: 40 20% 92%;
+    --popover: 30 8% 18%;
+    --popover-foreground: 40 20% 92%;
+    /* Sage green primary in dark mode */
+    --primary: 100 12% 57%;
+    --primary-foreground: 0 0% 100%;
+    /* Warm sand secondary in dark mode */
+    --secondary: 40 30% 30%;
+    --secondary-foreground: 40 20% 92%;
+    /* Soft coral accent in dark mode */
+    --accent: 12 50% 45%;
+    --accent-foreground: 40 20% 92%;
+    /* Muted warm tones */
+    --muted: 30 8% 25%;
+    --muted-foreground: 40 10% 65%;
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 30 8% 25%;
+    --input: 30 8% 25%;
+    --ring: 100 12% 57%;
+    /* Chart colors for dark mode */
+    --chart-1: 100 12% 60%;
+    --chart-2: 12 62% 70%;
+    --chart-3: 40 45% 55%;
+    --chart-4: 100 20% 50%;
+    --chart-5: 12 50% 55%;
+    /* Sidebar colors for dark mode */
+    --sidebar-background: 30 10% 12%;
+    --sidebar-foreground: 40 20% 92%;
+    --sidebar-primary: 100 12% 57%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 30 8% 22%;
+    --sidebar-accent-foreground: 40 20% 92%;
+    --sidebar-border: 30 8% 20%;
+    --sidebar-ring: 100 12% 57%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .word-break {
+    word-break: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
+  }
+}
